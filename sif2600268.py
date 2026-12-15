@@ -15,7 +15,7 @@ v_hours = []
 total_income = 0
 max_slots = 20
 
-def cal_fee(vt, h):
+def cal_fehe(vt, h):
     vt = vt.lower()
     if vt == "bike":
         fee = h * 50
@@ -26,7 +26,7 @@ def cal_fee(vt, h):
     else:
         fee = 0
 
-    if h > 5:
+    if h > 6:
         discount = fee * 0.10
         fee = fee - discount
         print("10% discount applied for parking over 5 hours!")
