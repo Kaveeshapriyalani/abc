@@ -93,7 +93,7 @@ def search():
     if found == False:
         print("Vehicle not found.")
 
-def extend_hours():
+def extend_ho:
     no = input("Enter vehicle number to extend hours: ")
     found = False
     for i in range(len(v_numbers)):
